@@ -1,0 +1,20 @@
+# Wildy Pack
+
+> Wildy Pack is a free, cozy wizard survivor game for iPhone and Android by Buğra Şıkel (https://bugra.work). Your staff fires on its own and you only steer: a little mage and a pack of loyal animal companions hold back swarms of cartoon monsters across ten magical realms.
+
+- Status: not released yet. Coming soon to the App Store and Google Play; there are no store links or ratings yet.
+- Platforms: iOS and Android. Price: free, with optional in-app purchases and optional rewarded ads.
+- How it plays: one-finger joystick controls, short runs, a spell card to pick at every level-up, glowing attack circles to dodge.
+- Companions (7): Spark Pup, Storm Eagle, Shield Turtle, Magnet Ghost, Healing Penguin, Lucky Cat and Swift Tiger, found as seals during runs.
+- Currencies: gold buys staffs, robes and talents; star dust buys legendary robes and playable heroes.
+- Offline: runs work offline; the weekly leaderboard, rewards, purchases and ads need a connection.
+- This site is available in 85 languages, one folder per locale (for example /tr-TR/, /de-DE/, /ja-JP/).
+
+## Pages
+
+- [Home (English)](https://wildypack.bugra.work/): what the game is, features, screenshots and gameplay video
+- [Support and FAQ](https://wildypack.bugra.work/support.html): how to play, companions, currencies, purchases, leaderboard
+- [Privacy Policy](https://wildypack.bugra.work/privacy.html)
+- [Terms of Use](https://wildypack.bugra.work/terms.html)
+- [Delete my data](https://wildypack.bugra.work/delete-data.html)
+- [Sitemap](https://wildypack.bugra.work/sitemap.xml): every locale page
