@@ -1,0 +1,9 @@
+{
+  "xp": 1.0,
+  "gold": 1.0,
+  "enemyHp": 1.0,
+  "enemyDamage": 1.0,
+  "spawnRate": 1.0,
+  "bossHp": 1.0,
+  "learnerRuns": 3
+}
