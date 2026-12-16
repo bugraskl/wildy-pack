@@ -13,26 +13,29 @@
 <main>
 <nav><a href="./">Wildy Pack</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="delete-data.html">Delete my data</a> &middot; <a href="support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p><strong>Effective date:</strong> 2026-12-08</p>
-<p>This policy explains what information the mobile game Wildy Pack ("the game", "we", "us") collects, why, who it is shared with, and what choices you have. We keep data collection small: there is no email, name or phone number sign-up, and the game does not send gameplay analytics to us.</p>
+<p><strong>Effective date:</strong> 2026-12-16</p>
+<p>This policy explains what information the mobile game Wildy Pack ("the game", "we", "us") collects, why, who it is shared with, and what choices you have. We keep data collection small: there is no email, name or phone number sign-up. The game sends us a small set of pseudonymous gameplay statistics, described below, so that we can balance and fix it.</p>
 
 <h2>1. Who is responsible</h2>
 <p>The controller of your data is Buğra Şıkel, Bursa, Türkiye. Contact: bugraskl@gmail.com.</p>
 
 <h2>2. What we collect</h2>
-<p><strong>Anonymous account.</strong> When the game first uses online features (the leaderboard and weekly rewards), it creates an anonymous account with our backend provider (Supabase, EU region, Frankfurt). It has a random user id. We do not ask for your email, real name or phone number.</p>
+<p><strong>Anonymous account.</strong> When the game first uses online features (the leaderboard, weekly rewards and gameplay statistics), it creates an anonymous account with our backend provider (Google Firebase, database in the EU). It has a random user id. We do not ask for your email, real name or phone number.</p>
 <p><strong>Leaderboard.</strong> We store one row per player: a display name, your furthest stage, your account level, the stage you reached this week, and the robe and hair colour of your wizard (so other players see your avatar). The display name starts as an automatically generated pseudonym (for example "Starry Wizard 042"); you can change it. Other players can see this row on the global and weekly leaderboards, so do not put your real name or other personal information in it. A list of offensive words is blocked on our server, and we may change or reset names that break our <a href="terms.html">Terms of Use</a>.</p>
-<p><strong>Weekly rewards.</strong> When a weekly leaderboard reward is claimed, we store which week was claimed, your rank and the reward, so it is paid only once.</p>
+<p><strong>Weekly rewards.</strong> Rewards are worked out from last week's leaderboard row. That a reward was paid is stored only on your device.</p>
+<p><strong>Gameplay statistics.</strong> Linked to your anonymous user id, we store: for each finished run, the stage where it started and ended, how long it lasted, the class, character, weapon, equipment, companions and upgrade cards used, gold, defeated monsters and level; how far you got in your first session (for example "first upgrade chosen"); for each play session, its length, the number of runs and the number of days since you first opened the game; and technical values (game version, platform, device memory size, frame time). We use this to see where the game is too hard, confusing or slow. It is our own measurement, runs on our Firebase database, is not shown to other players and is not used for advertising. Game versions that show "Share gameplay stats" in Settings let you switch it off there; in older versions, email us to object.</p>
+<p><strong>Ad income records.</strong> When an ad is paid, we store its placement, format, value and currency, linked to your anonymous user id, to understand how the game is funded.</p>
 <p><strong>Purchases.</strong> Purchases are processed by Apple or Google. We never see your card details. We use RevenueCat, a purchase validation service, which receives purchase receipts, product ids, an anonymous RevenueCat app user id and device and operating system information, so that your purchases and "Remove Ads" work and can be restored.</p>
 <p><strong>Advertising.</strong> The game shows ads through Google AdMob. AdMob may collect device identifiers (the advertising ID, or IDFA on iOS if you allow it), coarse location derived from your IP address, and ad interaction data. This is used for ad delivery, ad measurement and, if you consent, ad personalisation. See section 5.</p>
 <p><strong>Notifications.</strong> If you allow notifications, the game schedules local reminders on your device (for example daily rewards). They are created on the device; we do not run a push notification server and receive nothing from them. You can turn them off in the game settings or in your device settings.</p>
 <p><strong>Save data.</strong> Your progress, items and settings are stored locally on your device. Runs can be played without an internet connection; the leaderboard, weekly rewards, purchases and ads need one.</p>
-<p>We do not collect your precise location, contacts, photos, microphone or camera data, and we do not run our own analytics or tracking.</p>
+<p>We do not collect your precise location, contacts, photos, microphone or camera data, and we do not track you across other companies' apps or websites ourselves.</p>
 
 <h2>3. How we use data, and legal bases (GDPR / UK GDPR)</h2>
 <div class="tw"><table><thead><tr><th>Purpose</th><th>Data</th><th>Legal basis</th></tr></thead><tbody>
-<tr><td>Provide the leaderboard and weekly rewards</td><td>account id, leaderboard row, reward claims</td><td>Contract (Art. 6(1)(b))</td></tr>
+<tr><td>Provide the leaderboard and weekly rewards</td><td>account id, leaderboard row</td><td>Contract (Art. 6(1)(b))</td></tr>
 <tr><td>Keep the leaderboard fair (limits on how fast progress can rise, name filter)</td><td>account id, leaderboard row</td><td>Legitimate interest (Art. 6(1)(f))</td></tr>
+<tr><td>Balance, fix and improve the game</td><td>account id, gameplay statistics, ad income records</td><td>Legitimate interest (Art. 6(1)(f)); you can object by switching the statistics off or by emailing us</td></tr>
 <tr><td>Process and restore purchases</td><td>purchase data</td><td>Contract (Art. 6(1)(b))</td></tr>
 <tr><td>Show personalised ads</td><td>advertising identifiers, ad interaction data</td><td>Consent (Art. 6(1)(a)), given through the consent message and withdrawable at any time</td></tr>
 <tr><td>Show non-personalised ads, measure and limit ads</td><td>limited ad data</td><td>Legitimate interest, or consent where required by law</td></tr>
@@ -41,7 +44,7 @@
 <h2>4. Sharing and processors</h2>
 <p>We share data only with service providers acting for us or, for ads and purchases, under their own responsibility:</p>
 <ul>
-<li>Supabase (backend hosting, EU region)</li>
+<li>Google Firebase (anonymous sign-in and database, EU data location)</li>
 <li>RevenueCat (purchase validation)</li>
 <li>Apple App Store and Google Play (payment processing)</li>
 <li>Google AdMob (advertising)</li>
@@ -53,19 +56,20 @@
 
 <h2>6. Retention</h2>
 <ul>
-<li>Leaderboard row, reward claims and anonymous account: kept until you delete them.</li>
+<li>Leaderboard row and anonymous account: kept until you delete them.</li>
+<li>Gameplay statistics and ad income records: kept for at most 12 months, or until you delete them.</li>
 <li>Purchase records: kept by Apple, Google and RevenueCat under their own policies and legal obligations.</li>
 <li>Local save data: stays on your device until you uninstall the game.</li>
 </ul>
 
 <h2>7. Deleting your data</h2>
-<p>Open Settings, then "Data &amp; privacy", and tap "Delete". This permanently erases your leaderboard row, your reward claims and your anonymous account. Local progress stays on your device until you uninstall the app. You can also email bugraskl@gmail.com. Step by step: <a href="delete-data.html">Delete my data</a>. Data held by Apple, Google, RevenueCat or AdMob is governed by their own processes.</p>
+<p>Open Settings, then "Data &amp; privacy", and tap "Delete". This permanently erases your leaderboard row and your anonymous account and, in game versions that show "Share gameplay stats" in Settings, your gameplay statistics and ad income records. In older versions, email us to have those statistics erased (ideally before you tap "Delete", while your leaderboard name still lets us find them). Local progress stays on your device until you uninstall the app. You can also email bugraskl@gmail.com. Step by step: <a href="delete-data.html">Delete my data</a>. Data held by Apple, Google, RevenueCat or AdMob is governed by their own processes.</p>
 
 <h2>8. Your rights under GDPR / UK GDPR</h2>
 <p>If you are in the EEA, the UK or Switzerland, you have the right to access, rectify, erase, restrict or object to processing of your data, to data portability, to withdraw consent at any time (without affecting earlier processing), and to lodge a complaint with your local data protection authority. Because we do not hold your email, we may ask for your leaderboard display name to find your data. Turkish residents have the equivalent rights under KVKK (Law No. 6698).</p>
 
 <h2>9. International transfers</h2>
-<p>Our backend is hosted in the EU (Frankfurt). Some providers (for example AdMob and RevenueCat) may process data outside your country, including in the United States. Where required, they rely on safeguards such as Standard Contractual Clauses or an adequacy framework.</p>
+<p>Our database is located in the EU. Some providers (for example Google, AdMob and RevenueCat) may process data outside your country, including in the United States. Where required, they rely on safeguards such as Standard Contractual Clauses or an adequacy framework.</p>
 
 <h2>10. US state privacy rights (including California)</h2>
 <p>We do not sell personal information for money. Under some US state laws, sharing identifiers and ad interaction data with an advertising provider for personalised advertising can count as "sharing" or a "sale". You can opt out through the in-game privacy options and by limiting ad tracking in your device settings. You may also request access to, or deletion of, your data, and we will not discriminate against you for using these rights.</p>
